@@ -1,0 +1,16 @@
+BETTING MANAGER - VERSIONE 1.0
+
+File da pubblicare nella root del repository GitHub Pages:
+- index.html
+- manifest.webmanifest
+- sw.js
+- icon-192.png
+- icon-512.png
+
+L'app parte senza storico, prelievi o perdite pregressi. I capitali iniziali sono a zero e modificabili da Impostazioni.
+I dati vengono salvati localmente nel browser del dispositivo. Esportare periodicamente il backup JSON.
+NON pubblicare mai backup JSON, Excel compilati o altri dati personali nel repository GitHub pubblico.
+
+Installazione Android: aprire l'indirizzo HTTPS del sito con Chrome, menu ⋮, quindi "Installa app" oppure "Aggiungi a schermata Home".
+
+Nota: l'esportazione Excel usa SheetJS da CDN e richiede almeno un primo caricamento con connessione internet; l'app e le funzioni principali restano disponibili offline dopo la prima apertura e il caching.
